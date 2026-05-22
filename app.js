@@ -3,7 +3,7 @@ const express = require('express');
 const app = express();
 
 app.get('/', (req, res) => {
-    res.send('Servidor activo');
+    res.send('API en funcionamiento');
 });
 
 app.listen(3000, () => {
